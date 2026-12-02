@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Charla con la poetisa Chloe María Valdivieso</title>
+      <description>Rebelión · Feminismos — https://rebelion.org/charla-con-la-poetisa-chloe-maria-valdivieso/</description>
+      <link>https://rebelion.org/charla-con-la-poetisa-chloe-maria-valdivieso/</link>
+      <guid isPermaLink="false">910665eee594aec2</guid>
+      <pubDate>Wed, 02 Dec 2026 10:48:43 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/910665eee594aec2.mp3" length="2619360" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Afganistán, los talibanes y la cuestión de la mujer</title>
+      <description>Rebelión · Feminismos — https://rebelion.org/afganistan-los-talibanes-y-la-cuestion-de-la-mujer/</description>
+      <link>https://rebelion.org/afganistan-los-talibanes-y-la-cuestion-de-la-mujer/</link>
+      <guid isPermaLink="false">4ce849a17e168f8e</guid>
+      <pubDate>Wed, 02 Dec 2026 10:47:50 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/4ce849a17e168f8e.mp3" length="3406032" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Vengo del futuro para contarte lo que sucedió en Argentina: la motosierra acabó con los recursos para violencias machistas</title>
       <description>Rebelión · Feminismos — https://rebelion.org/vengo-del-futuro-para-contarte-lo-que-sucedio-en-argentina-la-motosierra-acabo-con-los-recursos-para-violencias-machistas/</description>
       <link>https://rebelion.org/vengo-del-futuro-para-contarte-lo-que-sucedio-en-argentina-la-motosierra-acabo-con-los-recursos-para-violencias-machistas/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">b37505eb43fc19ac</guid>
       <pubDate>Thu, 29 Oct 2026 18:27:36 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/b37505eb43fc19ac.mp3" length="2813472" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La dictadura de Bukele: ambiente familiar, aplican restricciones</title>
-      <description>Rebelión · Feminismos — https://rebelion.org/la-dictadura-de-bukele-ambiente-familiar-aplican-restricciones/</description>
-      <link>https://rebelion.org/la-dictadura-de-bukele-ambiente-familiar-aplican-restricciones/</link>
-      <guid isPermaLink="false">254ce646ced61843</guid>
-      <pubDate>Wed, 28 Oct 2026 18:21:06 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/254ce646ced61843.mp3" length="4266288" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>ExpoFamily: defender la familia sin hablar de los cuidados</title>
-      <description>Rebelión · Feminismos — https://rebelion.org/expofamily-defender-la-familia-sin-hablar-de-los-cuidados/</description>
-      <link>https://rebelion.org/expofamily-defender-la-familia-sin-hablar-de-los-cuidados/</link>
-      <guid isPermaLink="false">f53c86632881e2f7</guid>
-      <pubDate>Mon, 26 Oct 2026 18:40:20 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/f53c86632881e2f7.mp3" length="1639728" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
