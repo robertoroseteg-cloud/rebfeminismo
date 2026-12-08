@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Claudia Jones, el oráculo al Sur</title>
+      <description>Rebelión · Feminismos — https://rebelion.org/claudia-jones-el-oraculo-al-sur/</description>
+      <link>https://rebelion.org/claudia-jones-el-oraculo-al-sur/</link>
+      <guid isPermaLink="false">35109a9c5dc5a0c1</guid>
+      <pubDate>Tue, 08 Dec 2026 02:00:48 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/35109a9c5dc5a0c1.mp3" length="13642848" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Energía masculina y femenina: cuando la manosfera se disfraza de desarrollo personal</title>
       <description>Rebelión · Feminismos — https://rebelion.org/energia-masculina-y-femenina-cuando-la-manosfera-se-disfraza-de-desarrollo-personal/</description>
       <link>https://rebelion.org/energia-masculina-y-femenina-cuando-la-manosfera-se-disfraza-de-desarrollo-personal/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">ab8dba4a4df5de17</guid>
       <pubDate>Thu, 12 Nov 2026 19:52:33 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/ab8dba4a4df5de17.mp3" length="2130912" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«Es posible crear una nueva comunidad digital donde mujeres y disidencias podamos encontrarnos»</title>
-      <description>Rebelión · Feminismos — https://rebelion.org/es-posible-crear-una-nueva-comunidad-digital-donde-mujeres-y-disidencias-podamos-encontrarnos/</description>
-      <link>https://rebelion.org/es-posible-crear-una-nueva-comunidad-digital-donde-mujeres-y-disidencias-podamos-encontrarnos/</link>
-      <guid isPermaLink="false">7ebb9eccef6657a4</guid>
-      <pubDate>Sat, 07 Nov 2026 17:45:20 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/7ebb9eccef6657a4.mp3" length="3667104" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
