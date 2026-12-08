@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Denuncias falsas: ¿Padres separados unidos contra las mujeres?</title>
+      <description>Rebelión · Feminismos — https://rebelion.org/denuncias-falsas-padres-separados-unidos-contra-las-mujeres/</description>
+      <link>https://rebelion.org/denuncias-falsas-padres-separados-unidos-contra-las-mujeres/</link>
+      <guid isPermaLink="false">3b7b74a07d3eaf70</guid>
+      <pubDate>Tue, 08 Dec 2026 23:31:16 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/3b7b74a07d3eaf70.mp3" length="2245392" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Claudia Jones, el oráculo al Sur</title>
       <description>Rebelión · Feminismos — https://rebelion.org/claudia-jones-el-oraculo-al-sur/</description>
       <link>https://rebelion.org/claudia-jones-el-oraculo-al-sur/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">cca816663605a845</guid>
       <pubDate>Thu, 12 Nov 2026 19:53:58 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/cca816663605a845.mp3" length="6919488" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Paternidad amenazada o masculinidad a la defensiva? Una crítica al proyecto de falsas denuncias en Chile</title>
-      <description>Rebelión · Feminismos — https://rebelion.org/paternidad-amenazada-o-masculinidad-a-la-defensiva-una-critica-al-proyecto-de-falsas-denuncias-en-chile/</description>
-      <link>https://rebelion.org/paternidad-amenazada-o-masculinidad-a-la-defensiva-una-critica-al-proyecto-de-falsas-denuncias-en-chile/</link>
-      <guid isPermaLink="false">ab8dba4a4df5de17</guid>
-      <pubDate>Thu, 12 Nov 2026 19:52:33 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/ab8dba4a4df5de17.mp3" length="2130912" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
