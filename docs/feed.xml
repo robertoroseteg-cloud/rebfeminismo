@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Jorge Quiroz y la masculinidad sacrificial</title>
+      <description>Rebelión · Feminismos — https://rebelion.org/jorge-quiroz-y-la-masculinidad-sacrificial/</description>
+      <link>https://rebelion.org/jorge-quiroz-y-la-masculinidad-sacrificial/</link>
+      <guid isPermaLink="false">417b20454055d0a1</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:24 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/417b20454055d0a1.mp3" length="1667808" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Masculinidad y malestar emocional en la Generación Z: Alternativas</title>
       <description>Rebelión · Feminismos — https://rebelion.org/masculinidad-y-malestar-emocional-en-la-generacion-z-alternativas/</description>
       <link>https://rebelion.org/masculinidad-y-malestar-emocional-en-la-generacion-z-alternativas/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">bd55326a2103f4a5</guid>
       <pubDate>Fri, 27 Nov 2026 21:13:21 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/bd55326a2103f4a5.mp3" length="4215024" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Su negacionismo, nuestras vidas</title>
-      <description>Rebelión · Feminismos — https://rebelion.org/su-negacionismo-nuestras-vidas/</description>
-      <link>https://rebelion.org/su-negacionismo-nuestras-vidas/</link>
-      <guid isPermaLink="false">2e3c394d64cb8d73</guid>
-      <pubDate>Thu, 26 Nov 2026 21:29:01 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/2e3c394d64cb8d73.mp3" length="1186416" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
