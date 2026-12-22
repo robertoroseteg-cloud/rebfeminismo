@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Memoria feminista en acción</title>
+      <description>Rebelión · Feminismos — https://rebelion.org/memoria-feminista-en-accion/</description>
+      <link>https://rebelion.org/memoria-feminista-en-accion/</link>
+      <guid isPermaLink="false">f03fe0341922781d</guid>
+      <pubDate>Tue, 22 Dec 2026 19:18:38 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/f03fe0341922781d.mp3" length="3471120" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Jorge Quiroz y la masculinidad sacrificial</title>
       <description>Rebelión · Feminismos — https://rebelion.org/jorge-quiroz-y-la-masculinidad-sacrificial/</description>
       <link>https://rebelion.org/jorge-quiroz-y-la-masculinidad-sacrificial/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">690435ec01783aec</guid>
       <pubDate>Sat, 28 Nov 2026 19:58:09 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/690435ec01783aec.mp3" length="2824416" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Refundar la izquierda desde la sostenibilidad de la vida</title>
-      <description>Rebelión · Feminismos — https://rebelion.org/refundar-la-izquierda-desde-la-sostenibilidad-de-la-vida/</description>
-      <link>https://rebelion.org/refundar-la-izquierda-desde-la-sostenibilidad-de-la-vida/</link>
-      <guid isPermaLink="false">bd55326a2103f4a5</guid>
-      <pubDate>Fri, 27 Nov 2026 21:13:21 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/bd55326a2103f4a5.mp3" length="4215024" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
