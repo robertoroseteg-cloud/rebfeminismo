@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Malestares masculinos y feminismos</title>
+      <description>Rebelión · Feminismos — https://rebelion.org/malestares-masculinos-y-feminismos/</description>
+      <link>https://rebelion.org/malestares-masculinos-y-feminismos/</link>
+      <guid isPermaLink="false">b36876508485b1d6</guid>
+      <pubDate>Tue, 29 Dec 2026 19:55:03 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/b36876508485b1d6.mp3" length="3387888" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Cuánto tiempo más vamos a pedir a las mujeres saharauis que resistan?</title>
       <description>Rebelión · Feminismos — https://rebelion.org/cuanto-tiempo-mas-vamos-a-pedir-a-las-mujeres-saharauis-que-resistan/</description>
       <link>https://rebelion.org/cuanto-tiempo-mas-vamos-a-pedir-a-las-mujeres-saharauis-que-resistan/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">beaa5d83ad880c1c</guid>
       <pubDate>Thu, 03 Dec 2026 15:05:10 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/beaa5d83ad880c1c.mp3" length="3496320" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Charla con la poetisa Chloe María Valdivieso</title>
-      <description>Rebelión · Feminismos — https://rebelion.org/charla-con-la-poetisa-chloe-maria-valdivieso/</description>
-      <link>https://rebelion.org/charla-con-la-poetisa-chloe-maria-valdivieso/</link>
-      <guid isPermaLink="false">910665eee594aec2</guid>
-      <pubDate>Wed, 02 Dec 2026 10:48:43 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebfeminismo/episodios/910665eee594aec2.mp3" length="2619360" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
